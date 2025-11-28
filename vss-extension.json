@@ -1,0 +1,32 @@
+{
+  "manifestVersion": 1,
+  "id": "aisys2-extension",
+  "publisher": "Auditesteconsultorialtda",
+  "version": "1.0.14",
+  "name": "AiSys DevOps Assistant (AiSys_2)",
+  "public": false,
+  "description": "Adiciona a aba AiSys_2 em Work Items (Epic, Feature, Story, Task, Test Case) e cria campos custom via script.",
+  "details": {
+    "path": "overview.md"
+  },
+  "targets": [ { "id": "Microsoft.VisualStudio.Services" } ],
+  "icons": { "default": "images/icon.png" },
+  "categories": ["Azure Boards"],
+  "files": [
+    { "path": "dist", "addressable": true },
+    { "path": "images", "addressable": true },
+    { "path": "overview.md", "addressable": true }
+  ],
+  "contributions": [
+    {
+      "id": "aisys2-tab",
+      "type": "ms.vss-work-web.work-item-form-page",
+      "targets": ["ms.vss-work-web.work-item-form"],
+      "properties": {
+        "name": "AiSys Assistant",
+        "uri": "dist/index.html"
+      }
+    }
+  ],
+  "scopes": ["vso.work_write"]
+}

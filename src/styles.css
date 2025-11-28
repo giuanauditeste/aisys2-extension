@@ -1,0 +1,17 @@
+body { font-family: "Segoe UI", Roboto, Arial, sans-serif; background:#fff; color:#222; }
+.root { padding: 16px; }
+.section { border-bottom: 1px solid #eee; padding: 12px 0; }
+.label { font-weight: 600; margin-bottom: 6px; }
+.textarea { width: 100%; min-height: 120px; border-radius:6px; padding:8px; border:1px solid #dcdcdc; }
+.header { display:flex; align-items:center; justify-content:space-between; }
+
+.error-message {
+  color: #a80000;
+  background-color: #ffe8e8;
+  border: 1px solid #a80000;
+  padding: 16px;
+  border-radius: 6px;
+}
+
+/* small responsive */
+@media (max-width: 800px) { .textarea { min-height: 90px; } }

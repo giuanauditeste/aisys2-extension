@@ -1,0 +1,33 @@
+{
+  "name": "aisys2-extension",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AiSys_2 - Azure DevOps extension: custom tab + automated field creation",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "eslint . --ext ts,tsx --report-unused-disable-directives --max-warnings 0",
+    "preview": "vite preview",
+    "create-fields": "ts-node ./scripts/createFields.ts",
+    "configure-layouts": "ts-node ./scripts/configureLayouts.ts",
+    "inspect-layout": "ts-node ./scripts/inspectLayout.ts"
+  },
+  "dependencies": {
+    "azure-devops-extension-api": "^2.0.0",
+    "azure-devops-extension-sdk": "^3.0.24",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.24",
+    "@types/node-fetch": "^2.6.11",
+    "@types/react": "^18.0.0",
+    "@types/react-dom": "^18.0.0",
+    "@vitejs/plugin-react": "^4.2.0",
+    "dotenv": "^16.3.1",
+    "node-fetch": "^2.7.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.0.0",
+    "vite": "^5.0.0"
+  }
+}
